@@ -26,7 +26,7 @@
 #include <uk/arch/limits.h>
 #include <uk/plat/common/common.lds.h>
 
-#define RAM_BASE_ADDR	0x80000
+#define RAM_BASE_ADDR	0x20000
 
 OUTPUT_FORMAT("elf64-littleaarch64")
 OUTPUT_ARCH(aarch64)
